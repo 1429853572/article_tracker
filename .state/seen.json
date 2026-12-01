@@ -27042,5 +27042,85 @@
   "arxiv:2611.37898v1": {
     "source": "arxiv",
     "title": "AnyStitch: Generative Large Parallax Image Stitching"
+  },
+  "doi:10.5194/essd-2025-411": {
+    "source": "top_journal",
+    "title": "A spatially explicit dataset of agriculture liming across the contiguous United States"
+  },
+  "doi:10.1073/pnas.2617419123": {
+    "source": "top_journal",
+    "title": "Soil contamination and acidification jointly increased cereal cadmium and dietary exposure over four decades."
+  },
+  "doi:10.3390/agronomy16232374": {
+    "source": "top_journal",
+    "title": "Comparative Effects of Soil Conditioners, Biofertilizers, and Microbial Inoculants on Soil Fertility and Maize Productivity Under Annual Sheep Manure in Tropical Acidic Soil"
+  },
+  "doi:10.5194/bg-23-8577-2026": {
+    "source": "top_journal",
+    "title": "Effects of enhanced rock weathering on soil gas fluxes across UK land uses"
+  },
+  "doi:10.9734/ijpss/2026/v38i116449": {
+    "source": "top_journal",
+    "title": "Pedological Characteristics of the Four (4) Land-Use Units in the Kadzel Sub-Watershed (Lake Chad Basin, Diffa, Niger)"
+  },
+  "doi:10.3390/su182311934": {
+    "source": "top_journal",
+    "title": "Responses of Mineral-Associated Organic Carbon to Liming in Cd-Contaminated Subtropical Paddy Soils from the Poyang Lake Watershed: Implications for Sustainable Remediation and Safe Rice Production"
+  },
+  "doi:10.1007/s11270-026-10206-y": {
+    "source": "top_journal",
+    "title": "Industrial and Mining Waste-Contaminated Soil Alters Biochemical Biomarkers in Eisenia Andrei Earthworms"
+  },
+  "doi:10.56201/ijccp.v10.no6.2024.pg1.16": {
+    "source": "top_journal",
+    "title": "Geographical Assessment of Heavy Metal Concentrations in Soils at Selected Waste Dump Sites in Abuja Municipal Area Council, Federal Capital Territory, Nigeria"
+  },
+  "doi:10.1021/acs.langmuir.6c03499": {
+    "source": "top_journal",
+    "title": "Cation-Specific\nBridging Governs the pH-Dependent\nCoaggregation of Humic Acid and Phosphate: Molecular Insights into\nPhosphorus Retention and Mobility"
+  },
+  "doi:10.3390/agronomy16232375": {
+    "source": "top_journal",
+    "title": "Effects of Irrigation, Nitrogen Fertilization, and Aeration on Tomato Yield and Fruit Quality: Insights into Root–Soil–Microbe Interactions Under Greenhouse Conditions"
+  },
+  "doi:10.3389/fpls.2026.2004797": {
+    "source": "top_journal",
+    "title": "Overstory structure drives seedling traits via soil mediation: implications for plantation regeneration in semiarid rocky mountain restoration"
+  },
+  "doi:10.1007/s44378-026-00390-y": {
+    "source": "top_journal",
+    "title": "Multi-year field study links local bio-inoculants and plant extracts to improved soybean yield and rhizosphere functions"
+  },
+  "doi:10.69693/jesa.v4i1.150": {
+    "source": "top_journal",
+    "title": "Particle Swarm Optimization and Genetic Algorithms for Efficient Fertilizer and Pesticide Use"
+  },
+  "doi:10.3389/fpls.2026.2002808": {
+    "source": "top_journal",
+    "title": "Use of nitrogen-fixing cyanobacteria cultivated from mine water combination with compost for the restoration of mine area soil"
+  },
+  "doi:10.1021/acs.est.6c07117": {
+    "source": "top_journal",
+    "title": "Precipitation-Modulated\nDifferential Scavenging of\nAtmospheric Nitric Acid, Nitrogen Dioxide, and Particulate Nitrate:\nIsotopic Constraints on Wet Nitrate Sources"
+  },
+  "doi:10.56201/ijccp.v10.no6.2024.pg119.139": {
+    "source": "top_journal",
+    "title": "Role of Bioremediation in Environmental Sustainable Development"
+  },
+  "doi:10.1111/mmi.70137": {
+    "source": "top_journal",
+    "title": "CRISPR/Cas-Mediated Genome Editing in Azotobacter vinelandii and Stutzerimonas stutzeri."
+  },
+  "doi:10.1186/s12870-026-10108-5": {
+    "source": "top_journal",
+    "title": "Partially biodegradable phosphorylated sugarcane bagasse based poly (AA-co-AM) hydrogel as a soil conditioner for drought stress mitigation and supplementary nitrogen delivery in lupine (Lupinus termis L.)"
+  },
+  "doi:10.1186/s42408-026-00609-x": {
+    "source": "top_journal",
+    "title": "Microbially mediated soil carbon and nitrogen cycling after prescribed pile burning"
+  },
+  "doi:10.1007/s11368-026-04651-9": {
+    "source": "top_journal",
+    "title": "Integrating soil properties, land use and atmospheric deposition in the assessment and management of copper-smelter-affected soils: a comparison of Głogów (Poland) and Almalyk (Uzbekistan)"
   }
 }
