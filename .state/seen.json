@@ -30586,5 +30586,125 @@
   "doi:10.15421/442604": {
     "source": "top_journal",
     "title": "Transformation of the chemical composition of soils under the influence of Robinia pseudoacacia communities of different ages"
+  },
+  "doi:10.3390/drones10120937": {
+    "source": "top_journal",
+    "title": "IMU-Free Visual-LiDAR 3D Gaussian SLAM for UAV Inspection of Large Cable-Supported Bridges"
+  },
+  "arxiv:2612.37198v1": {
+    "source": "arxiv",
+    "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis"
+  },
+  "arxiv:2612.36778v1": {
+    "source": "arxiv",
+    "title": "Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map"
+  },
+  "arxiv:2612.38240v1": {
+    "source": "arxiv",
+    "title": "GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction"
+  },
+  "arxiv:2612.37408v1": {
+    "source": "arxiv",
+    "title": "CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy"
+  },
+  "arxiv:2612.37177v1": {
+    "source": "arxiv",
+    "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction"
+  },
+  "arxiv:2612.36944v1": {
+    "source": "arxiv",
+    "title": "VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction"
+  },
+  "doi:10.1117/12.3143457": {
+    "source": "top_journal",
+    "title": "Density-based spatial clustering and Hough transform for robust line feature matching"
+  },
+  "arxiv:2612.36188v1": {
+    "source": "arxiv",
+    "title": "SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction"
+  },
+  "arxiv:2612.29009": {
+    "source": "top_journal",
+    "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling"
+  },
+  "arxiv:2612.37777v1": {
+    "source": "arxiv",
+    "title": "Painter's GS: Progressive Residual Learning for Gaussian Splatting"
+  },
+  "arxiv:2612.37525v1": {
+    "source": "arxiv",
+    "title": "Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization"
+  },
+  "arxiv:2612.37418v1": {
+    "source": "arxiv",
+    "title": "DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset"
+  },
+  "arxiv:2612.37051v1": {
+    "source": "arxiv",
+    "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting"
+  },
+  "arxiv:2612.36877v1": {
+    "source": "arxiv",
+    "title": "EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition"
+  },
+  "doi:10.1117/12.3143283": {
+    "source": "top_journal",
+    "title": "Global consistent 3D reconstruction method for binocular multiline structured light without interframe stitching"
+  },
+  "arxiv:2612.37560v1": {
+    "source": "arxiv",
+    "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication"
+  },
+  "arxiv:2612.37446v1": {
+    "source": "arxiv",
+    "title": "Multimodal Unstructured Drive (MUDrive)"
+  },
+  "arxiv:2612.29914v2": {
+    "source": "arxiv",
+    "title": "NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption"
+  },
+  "arxiv:2612.37691v1": {
+    "source": "arxiv",
+    "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video"
+  },
+  "arxiv:2612.36775v1": {
+    "source": "arxiv",
+    "title": "Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions"
+  },
+  "arxiv:2612.36761v1": {
+    "source": "arxiv",
+    "title": "Learning a Spatial Memory Codec for Video World Models"
+  },
+  "arxiv:2612.36250v1": {
+    "source": "arxiv",
+    "title": "DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation"
+  },
+  "arxiv:2612.36222v1": {
+    "source": "arxiv",
+    "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval"
+  },
+  "arxiv:2612.34372v1": {
+    "source": "arxiv",
+    "title": "3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes"
+  },
+  "arxiv:2612.34213v1": {
+    "source": "arxiv",
+    "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection"
+  },
+  "arxiv:2612.33982v1": {
+    "source": "arxiv",
+    "title": "ReFOCUS: Object-Centric Learning and Reframing for Multi-View Object Insertion"
+  },
+  "arxiv:2612.33958v1": {
+    "source": "arxiv",
+    "title": "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation"
+  },
+  "arxiv:2612.33815v1": {
+    "source": "arxiv",
+    "title": "Progressive 4D Gaussian Splatting for Dynamic Scene Rendering"
+  },
+  "arxiv:2612.33055v1": {
+    "source": "arxiv",
+    "title": "Differential Radiation Observations Enable Decoupling of Absorption and Scattering in Water"
   }
 }
